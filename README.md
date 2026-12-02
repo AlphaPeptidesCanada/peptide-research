@@ -2,6 +2,23 @@
 
 Computational peptide research, molecular structure analysis, amino acid sequences and reproducible scientific notebooks published by Alpha Peptides Canada.
 
+## Molecular reference dataset and calculator
+
+This Canadian publisher's computational research library includes a reusable, source-linked molecular reference toolkit. It focuses on defined molecular species rather than commercial batch measurements.
+
+| Reference species | Molecular formula | Calculated average mass (g/mol) |
+| --- | --- | ---: |
+| BPC-157 | C62H98N16O22 | 1419.556 |
+| GHK-Cu (neutral 1:1 reference) | C14H22CuN6O4 | 401.914 |
+| TB-500 (N-acetylated fragment) | C38H68N10O14 | 889.018 |
+
+- [Reference dataset (CSV)](peptide-reference-data.csv)
+- [Data documentation, methods and citation](REFERENCE-DATA.md)
+- [Molecular formula and average mass calculator](Peptide-Molecular-Formula-and-Mass-Calculator.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/AlphaPeptidesCanada/peptide-research/blob/main/Peptide-Molecular-Formula-and-Mass-Calculator.ipynb)
+- [Reusable Python calculator](molecular_properties.py) · [Validation tests](test_molecular_properties.py)
+
+The formula-based calculator is not a dosing calculator or a product assay. Blend names do not identify a unique molecule, and the individual reference properties must not be interpreted as mixture-specific experimental findings.
+
 ## BPC-157: Molecular Structure and Research
 
 Explore the sequence-derived molecular formula, theoretical molecular mass, amino acid composition and two-dimensional structure of BPC-157 using Python and RDKit.
