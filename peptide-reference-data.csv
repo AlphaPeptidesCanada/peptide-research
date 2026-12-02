@@ -1,0 +1,4 @@
+reference_name,sequence_or_ligand,formula,calculated_average_mass_g_mol,pubchem_cid,source_url,identity_note
+"BPC-157","GEPPPGKPADDAGLV","C62H98N16O22","1419.556","9941957","https://pubchem.ncbi.nlm.nih.gov/compound/9941957","Neutral free-terminus reference"
+"GHK-Cu","GHK","C14H22CuN6O4","401.914","165429100","https://pubchem.ncbi.nlm.nih.gov/compound/165429100","Neutral 1:1 copper complex; other representations differ"
+"TB-500 fragment","Ac-LKKTETQ","C38H68N10O14","889.018","62707662","https://pubchem.ncbi.nlm.nih.gov/compound/62707662","Acetylated seven-residue fragment; not full-length thymosin beta-4"
