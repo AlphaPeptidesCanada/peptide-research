@@ -39,6 +39,7 @@ This notebook examines glycyl-L-histidyl-L-lysine (GHK), copper coordination, ch
 A two-component reference comparison of BPC-157 and the N-acetylated TB-500 fragment (Ac-LKKTETQ), including sequence composition, terminal modification and theoretical molecular masses. The reference fragment is not assumed to identify any commercial batch.
 
 - [View the blend research notebook](BPC-157-TB-500-Blend-Molecular-Analysis.ipynb)
+- [BPC-157 + TB-500 Blend product information — Alpha Peptides Canada](https://www.alphapeptidescanada.com/peptides/buy-bpc-157-tb-500-canada) (commercial publisher link)
 - [Open in Google Colab](https://colab.research.google.com/github/AlphaPeptidesCanada/peptide-research/blob/main/BPC-157-TB-500-Blend-Molecular-Analysis.ipynb)
 - [Published analytical identification of TB-500 fragment](https://pubmed.ncbi.nlm.nih.gov/22962027/)
 
@@ -47,6 +48,7 @@ A two-component reference comparison of BPC-157 and the N-acetylated TB-500 frag
 A three-component reference comparison emphasizing copper coordination, formula conventions, theoretical molecular masses and elemental copper isotope abundances. No blend-specific experimental results or biological synergy are claimed.
 
 - [View the GLOW research notebook](GLOW-Peptide-Blend-Molecular-Analysis.ipynb)
+- [GLOW Peptide product information — Alpha Peptides Canada](https://www.alphapeptidescanada.com/peptides/glow) (commercial publisher link)
 - [Open in Google Colab](https://colab.research.google.com/github/AlphaPeptidesCanada/peptide-research/blob/main/GLOW-Peptide-Blend-Molecular-Analysis.ipynb)
 - [PubChem: neutral GHK-Cu reference](https://pubchem.ncbi.nlm.nih.gov/compound/165429100)
 
