@@ -34,6 +34,22 @@ This notebook examines glycyl-L-histidyl-L-lysine (GHK), copper coordination, ch
 - [Open the GHK-Cu notebook in Google Colab](https://colab.research.google.com/github/AlphaPeptidesCanada/peptide-research/blob/main/GHK-Cu-Molecular-Structure-and-Research.ipynb)
 - [GHK-Cu product information — Alpha Peptides Canada](https://www.alphapeptidescanada.com/peptides/ghk-cu) (commercial publisher link)
 
+## BPC-157 + TB-500 Blend: Molecular Structure and Research
+
+A two-component reference comparison of BPC-157 and the N-acetylated TB-500 fragment (Ac-LKKTETQ), including sequence composition, terminal modification and theoretical molecular masses. The reference fragment is not assumed to identify any commercial batch.
+
+- [View the blend research notebook](BPC-157-TB-500-Blend-Molecular-Analysis.ipynb)
+- [Open in Google Colab](https://colab.research.google.com/github/AlphaPeptidesCanada/peptide-research/blob/main/BPC-157-TB-500-Blend-Molecular-Analysis.ipynb)
+- [Published analytical identification of TB-500 fragment](https://pubmed.ncbi.nlm.nih.gov/22962027/)
+
+## GLOW Peptide: GHK-Cu, BPC-157 and TB-500 Molecular Research
+
+A three-component reference comparison emphasizing copper coordination, formula conventions, theoretical molecular masses and elemental copper isotope abundances. No blend-specific experimental results or biological synergy are claimed.
+
+- [View the GLOW research notebook](GLOW-Peptide-Blend-Molecular-Analysis.ipynb)
+- [Open in Google Colab](https://colab.research.google.com/github/AlphaPeptidesCanada/peptide-research/blob/main/GLOW-Peptide-Blend-Molecular-Analysis.ipynb)
+- [PubChem: neutral GHK-Cu reference](https://pubchem.ncbi.nlm.nih.gov/compound/165429100)
+
 ## Publisher and research scope
 
 Published by [Alpha Peptides Canada](https://www.alphapeptidescanada.com/), a commercial research peptide supplier. These computational educational resources are not original experimental laboratory results, validation of commercial product quality, medical advice or evidence of clinical effectiveness. No independent scientific reviewer is claimed.
